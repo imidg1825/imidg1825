@@ -237,7 +237,7 @@ AI-assisted код также проходит инженерную валида
 
 **Infrastructure:** `Linux / Ubuntu` · `VPS` · `Docker` · `SSH` · `Xray / 3X-UI`
 
-**Engineering Tools:** `Git` · `GitHub` · `GitLab` · `CI/CD` · `Cursor` · `VS Code` · `Jira` · `TestIT`
+**Engineering Tools:** `Git` · `GitHub` · `GitLab` · `CI/CD` · `Cursor` · `Claude Code` · `VS Code` · `Jira` · `TestIT`
 
 **Control Systems — In Progress:** `ArduPilot` · `SITL` · `GPS / IMU` · `EKF` · `PID` · `Serial` · `RS-485` · `CAN` · `Logs & Diagnostics`
 
