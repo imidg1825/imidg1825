@@ -129,6 +129,48 @@ https://github.com/user-attachments/assets/2b08942f-f65b-4a96-aeb5-62ea8a6d47a2
 
 ---
 
+### 📦 ![WB Stock Sync — Wildberries Marketplace Automation](./assets/project-headings/wb-stock-sync.svg)
+
+**Backend Development · Business Automation · API Integration · QA Engineering**
+
+Проект разработан по внешнему техническому заданию для автоматизации складских и логистических процессов в экосистеме маркетплейса Wildberries (FBS).
+
+Самостоятельно спроектировал архитектуру и реализовал программный сервис для автоматической синхронизации товарных остатков, обработки заказов и взаимодействия с API маркетплейса.
+
+**Реализованная функциональность:**
+
+- Обработка складских выгрузок объёмом более 3 500 товарных позиций.
+- Синхронизация остатков по нескольким складам.
+- Учёт новых и отменённых заказов.
+- Обработка маркировки товаров «Честный знак» и формирование поставок.
+- Контроль целостности данных и проверка результатов синхронизации.
+- Обработка ошибок API и восстановление после временных сбоев.
+- Панель мониторинга со светлой и тёмной темами.
+- Telegram-уведомления о состоянии сервиса.
+- Автономный демонстрационный режим без подключения к внешним API.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/imidg1825/wb-stock-sync/main/docs/screenshots/dashboard-dark.png" alt="WB Stock Sync — тёмная тема панели мониторинга" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/imidg1825/wb-stock-sync/main/docs/screenshots/dashboard-light.png" alt="WB Stock Sync — светлая тема панели мониторинга" width="100%" />
+</p>
+
+Особое внимание уделено надёжности, архитектуре, безопасности интеграций и автоматизированному тестированию.
+
+**Quality Assurance:** 283 успешно пройденных автотеста.
+
+**Stack:** `Python` · `FastAPI` · `SQLite` · `HTTPX` · `Pydantic` · `Jinja2` · `REST API` · `Pytest` · `Ruff` · `OpenSpec` · `Git`
+
+**Status:** `Implemented · Public Portfolio Release`
+
+Разработка и проверка интеграций проводились в учебном API-контуре; публичная версия включает автономный демонстрационный режим.
+
+**[Исходный код и документация проекта](https://github.com/imidg1825/wb-stock-sync)**
+
+---
+
 ### ✈️ ![ArduPilot / Control Systems — In Progress](./assets/project-headings/ardupilot.svg)
 
 **Control Systems · Software Engineering · Testing & Diagnostics**
