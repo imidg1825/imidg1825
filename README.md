@@ -153,10 +153,6 @@ https://github.com/user-attachments/assets/2b08942f-f65b-4a96-aeb5-62ea8a6d47a2
   <img src="https://raw.githubusercontent.com/imidg1825/wb-stock-sync/main/docs/screenshots/dashboard-dark.png" alt="WB Stock Sync — тёмная тема панели мониторинга" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/imidg1825/wb-stock-sync/main/docs/screenshots/dashboard-light.png" alt="WB Stock Sync — светлая тема панели мониторинга" width="100%" />
-</p>
-
 Особое внимание уделено надёжности, архитектуре, безопасности интеграций и автоматизированному тестированию.
 
 **Quality Assurance:** 283 успешно пройденных автотеста.
