@@ -125,7 +125,13 @@ https://github.com/user-attachments/assets/2b08942f-f65b-4a96-aeb5-62ea8a6d47a2
 
 **Status:** `Active Development · Personal AI/EdTech Product`
 
-Первый курс завершен. Второй и третий курсы запланированы. Отдельный репозиторий проекта будет создан после завершения текущего этапа разработки.
+Первый курс завершён. Второй и третий курсы запланированы. Публичная демоверсия первых пяти занятий доступна бесплатно, без регистрации и ограничения по времени. Полный исходный код остаётся в закрытом репозитории.
+
+<p align="center">
+  <a href="https://imidg1825.github.io/python-interview-academy-demo/"><strong>🚀 Запустить демоверсию Python Interview Academy</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/imidg1825/python-interview-academy-demo"><strong>Описание и скриншоты на GitHub</strong></a>
+</p>
 
 ---
 
