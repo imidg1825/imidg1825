@@ -88,15 +88,19 @@ QA остаётся фундаментом моей разработки: я н�
 
 ---
 
-### 🎓 ![Python Interview Academy — AI-Powered Learning Platform](./assets/project-headings/python-academy.svg)
+### 🎓 ![Python Interview AI Academy — AI-Powered Learning Platform](./assets/project-headings/python-academy.svg)
 
 **AI Agents · Full-Stack Development · EdTech · Gamification · QA Engineering · AI-Assisted Development**
 
 <p align="center">
-  <img src="./python-academy-home.png" alt="Python Interview Academy — главная страница и ИИ-наставник Пай" width="100%" />
+  <img src="./python-academy-home.png" alt="Python Interview AI Academy — главная страница и ИИ-наставник Пай" width="100%" />
 </p>
 
-Собственная интеллектуальная образовательная платформа для изучения Python — от первых строк кода до профессионального программирования и подготовки к техническим собеседованиям.
+**Python Interview AI Academy (PIAA)** — интерактивная AI-академия программирования для подростков и взрослых.
+
+**Учись. Играй. Создавай.**
+
+Python — первое направление образовательной платформы, от первых строк кода до подготовки к техническим собеседованиям.
 
 Ключевая особенность платформы — встроенный автономный ИИ-агент, выполняющий роль персонального наставника. Его визуальное воплощение — котик Пай, который объясняет материал, предоставляет подсказки, проверяет выполненные задания, анализирует ошибки и помогает разобраться в программном коде.
 
@@ -128,7 +132,7 @@ https://github.com/user-attachments/assets/2b08942f-f65b-4a96-aeb5-62ea8a6d47a2
 Первый курс завершён. Второй и третий курсы запланированы. Публичная демоверсия первых пяти занятий доступна бесплатно, без регистрации и ограничения по времени. Полный исходный код остаётся в закрытом репозитории.
 
 <p align="center">
-  <a href="https://imidg1825.github.io/python-interview-academy-demo/"><strong>🚀 Запустить демоверсию Python Interview Academy</strong></a>
+  <a href="https://imidg1825.github.io/python-interview-academy-demo/"><strong>🚀 Запустить демоверсию Python Interview AI Academy</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/imidg1825/python-interview-academy-demo"><strong>Описание и скриншоты на GitHub</strong></a>
 </p>
