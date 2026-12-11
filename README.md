@@ -90,18 +90,19 @@ QA остаётся фундаментом моей разработки: я н�
 
 ### 🎓 ![Python Interview AI Academy — AI-Powered Learning Platform](./assets/project-headings/python-academy.svg)
 
+<p align="center">
+  <img src="./assets/piaa-emblem.png" alt="Фирменный знак Python Interview AI Academy (PIAA)" width="180" />
+</p>
+
+<p align="center"><strong>Учись. Играй. Создавай.</strong></p>
+
 **AI Agents · Full-Stack Development · EdTech · Gamification · QA Engineering · AI-Assisted Development**
 
 <p align="center">
   <img src="./python-academy-home.png" alt="Python Interview AI Academy — главная страница и ИИ-наставник Пай" width="100%" />
 </p>
 
-<p>
-  <img src="./assets/piaa-emblem.png" alt="Фирменный знак Python Interview AI Academy (PIAA)" width="140" align="absmiddle" />
-  <strong>Python Interview AI Academy (PIAA)</strong> — интерактивная AI-академия программирования для подростков и взрослых.
-</p>
-
-**Учись. Играй. Создавай.**
+**Python Interview AI Academy (PIAA)** — интерактивная AI-академия программирования для подростков и взрослых.
 
 Python — первое направление образовательной платформы, от первых строк кода до подготовки к техническим собеседованиям.
 
