@@ -96,7 +96,10 @@ QA остаётся фундаментом моей разработки: я н�
   <img src="./python-academy-home.png" alt="Python Interview AI Academy — главная страница и ИИ-наставник Пай" width="100%" />
 </p>
 
-**Python Interview AI Academy (PIAA)** — интерактивная AI-академия программирования для подростков и взрослых.
+<p>
+  <img src="./assets/piaa-emblem.png" alt="Фирменный знак Python Interview AI Academy (PIAA)" width="140" align="absmiddle" />
+  <strong>Python Interview AI Academy (PIAA)</strong> — интерактивная AI-академия программирования для подростков и взрослых.
+</p>
 
 **Учись. Играй. Создавай.**
 
