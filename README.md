@@ -125,9 +125,9 @@ Python — первое направление образовательной п
 <p align="center"><em>Интерактивная карта обучения — 12 модулей, 60 занятий.</em></p>
 
 <details>
-<summary><strong>▶ Смотреть демонстрационное видео (33 сек.)</strong></summary>
+<summary><strong>▶ Смотреть демонстрационное видео (40 сек.)</strong></summary>
 
-https://github.com/user-attachments/assets/2b08942f-f65b-4a96-aeb5-62ea8a6d47a2
+[Открыть MP4](https://github.com/imidg1825/imidg1825/blob/main/assets/academy-demo-40s.mp4)
 
 </details>
 
