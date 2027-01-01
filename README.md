@@ -140,6 +140,26 @@ Python — первое направление образовательной п
 
 ---
 
+### 🎙️ Экранный AI-суфлёр — Screen AI Prompter
+
+**AI-Assisted Engineering · Python · Desktop Application · Speech Recognition · QA**
+
+Разработал приложение для Windows, которое распознаёт вопросы из системного звука и в реальном времени выводит краткие текстовые подсказки в компактном окне. Подходит для тренировочных собеседований, обучения, рабочих технических обсуждений и викторин, где подсказки разрешены.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/imidg1825/Screen-AI-Prompter/main/docs/screenshots/sufler-demo.png" alt="Экранный AI-суфлёр: демонстрация вопроса и ответа" width="480">
+</p>
+
+**Stack:** Python · Tkinter · WASAPI · Groq Whisper · GigaChat · Cloudflare Workers AI · Windows DPAPI · PyInstaller
+
+**Quality Assurance:** 228 локальных тестов пройдено; подтверждён запуск самостоятельного Windows EXE с пустыми настройками. Каждый пользователь подключает собственные API-ключи.
+
+**Status:** `Implemented · Public Portfolio Release v1.0.0`
+
+[Исходный код и инструкция](https://github.com/imidg1825/Screen-AI-Prompter) · [Скачать для Windows](https://github.com/imidg1825/Screen-AI-Prompter/releases/tag/v1.0.0)
+
+---
+
 ### 📦 ![WB Stock Sync — Wildberries Marketplace Automation](./assets/project-headings/wb-stock-sync.svg)
 
 **Backend Development · Business Automation · API Integration · QA Engineering**
